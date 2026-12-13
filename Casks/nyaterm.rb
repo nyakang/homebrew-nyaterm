@@ -1,9 +1,9 @@
 cask "nyaterm" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.1.1"
-  sha256 arm:   "030d053d0c8c1e2962310979c3e64b740f22db81e3ff90af587ade142c1ce085",
-         intel: "db2b49bb431c89eae32dfb6834b7d171b2bdc98f77d11c1471f89c5493425abe"
+  version "2.1.2"
+  sha256 arm:   "d749a6975d4391cf0f5e58a48849f91e835fd5808fa0612bd3c8a2b057f167da",
+         intel: "a2f58d483e347822739e06e541884b70dd3fa159f267738ba8507400eeb17915"
 
   url "https://github.com/nyakang/nyaterm/releases/download/v#{version}/NyaTerm_#{version}_macos_#{arch}.dmg"
   name "NyaTerm"
